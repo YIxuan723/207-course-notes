@@ -42,7 +42,11 @@ import java.util.Locale;
  * Statements.
  */
 public class OrderSummary {
-
+  private static final double DISCOUNT_THRESHOLD = 200.0;
+  private static final double DISCOUNT_RATE = 0.10;
+  private static final double TAX_RATE = 0.13;
+  private static final double PREMIUM_PRICE = 100.0;
+  
   /**
    * Builds a human-readable, multi-line summary of an order.
    *
