@@ -40,7 +40,7 @@ public class MyHashing {
   public int hash(int value) {
     int p = seed;
     seed = value;
-    return (p + value) % MODULO;
+    return p;
   }
 
   /**
